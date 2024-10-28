@@ -1,6 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><h1>📈 GitHub Rule</h1>
 <h2>✏️ Git Flow 개념 정리</h2>
 <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*3-0EDzE63S_UZx2KbIz_dg.png" />
 <ul>
@@ -81,9 +78,7 @@ hotfix/기능 | 이미 배포된 버전에 문제가 발생했을 때, 해당 �
 
 <br />
 
-<html>
-<body>
-<!--StartFragment--><h2>💬 Git Commit Message Rule</h2>
+<h2>💬 Git Commit Message Rule</h2>
 
 태그 이름 | 설명
 -- | --
@@ -97,12 +92,3 @@ Test | 테스트를 추가하거나 테스트 리팩토링을 수행한 경우 (
 Chore | 빌드 설정, 의존성 업데이트 등의 사소한 작업을 수행한 경우
 Rename | 파일 또는 폴더명을 수정하거나 파일을 옮기는 작업을 수행한 경우
 Remove | 파일 또는 폴더를 삭제한 경우
-
-
-<!-- notionvc: 1ecf883a-96e5-4f26-a2cf-2a91941b04a9 --><!--EndFragment-->
-</body>
-</html>
-
-<!-- notionvc: 5ec4f51d-9f9a-4ec3-9b95-62c5d1d61cd3 --><!--EndFragment-->
-</body>
-</html>
