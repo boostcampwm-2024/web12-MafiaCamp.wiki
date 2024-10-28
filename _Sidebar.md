@@ -9,7 +9,7 @@
 ## 🎯프로젝트 규칙
 
 - [📖팀 그라운드 룰](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%96%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [☑️코드 컨벤션](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%E2%98%91%EF%B8%8F%C2%A0%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [☑️코드 컨벤션](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%E2%98%91%EF%B8%8F%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📈GitHub Rule](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%88-GitHub-Rule)
 
 ## 💻프로젝트 기획
