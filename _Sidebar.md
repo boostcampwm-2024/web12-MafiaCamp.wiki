@@ -4,7 +4,7 @@
 
 - 팀원 소개
 - 프로젝트 소개
-- [🎯우리들의 목표](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%EB%AA%A9%ED%91%9C)
+- [🎯우리들의 목표](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%8E%AF%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%EB%AA%A9%ED%91%9C)
 
 ## 🎯프로젝트 규칙
 
