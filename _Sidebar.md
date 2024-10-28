@@ -8,7 +8,7 @@
 ## 🎯 프로젝트 규칙
 
 - [팀 그라운드 룰](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- 코드 컨벤션
+- [코드 컨벤션](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%E2%98%91%EF%B8%8F%C2%A0%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [GitHub Rule](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%88-GitHub-Rule)
 - [우리들의 목표](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%EB%AA%A9%ED%91%9C)
 - 폴더 구조
