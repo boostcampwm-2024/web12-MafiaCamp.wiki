@@ -42,6 +42,12 @@
 
 - `Turbopack`
 
+<hr />
+
+<img src="https://github.com/user-attachments/assets/a70e6bcc-7c6d-49f2-b806-b2a02f0a383f" style="border: 1px solid red;"/>
+
+<hr />
+
   Turbopack(베타)은 JavaScript와 TypeScript에 최적화된 점진적 번들러로, Rust로 작성되었으며 Next.js에 내장되어 있습니다. 아직 베타 버전이기 때문에 build 시에는 사용할 수 없고 `dev 모드`에서만 사용할 수 있지만 그럼에도 Turbopack을 사용할 수 있다는 점에서 크게 관심이 생겼습니다. Next.js 15 버전에서는 `Turbopack Dev` 가 안정화되었다고 발표되었습니다. Turbopack은 Rust로 작성되었기 때문에 웹팩보다 700배 빠르고, Vite보다 10배 빠르다고 알려져 있습니다. 이와 같은 이유로 Turbopack를 사용하여 개발 속도 향상을 기대하고 있습니다.
 
 - `캐시 정책 완화`
