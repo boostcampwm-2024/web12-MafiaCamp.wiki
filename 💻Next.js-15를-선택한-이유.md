@@ -6,7 +6,7 @@
 
 ## Next.js란?
 
-`Next.js`란 풀스택 웹 애플리케이션 구축을 위한 React 프레임워크입니다. Next.js는 번들링, 컴파일링 등 React에 필요한 도구를 추상화하고 자동으로 구성합니다. 이를 통해 애플리케이션 설정에 들이는 시간을 줄일 수 있습니다. 또한 서버 사이드 렌더링(Server-Side Rendering, SSR)과 정적 사이트 생성(Static Site Generation, SSG) 등의 기능을 제공함으로써 더 나은 사용자 경험과 개발저 편의성을 제공합니다.
+`Next.js`란 풀스택 웹 애플리케이션 구축을 위한 React 프레임워크입니다. Next.js는 번들링, 컴파일링 등 React에 필요한 도구를 추상화하고 자동으로 구성합니다. 이를 통해 애플리케이션 설정에 들이는 시간을 줄일 수 있습니다. 또한 서버 사이드 렌더링(Server-Side Rendering, SSR)과 정적 사이트 생성(Static Site Generation, SSG) 등의 기능을 제공함으로써 더 나은 사용자 경험과 개발자 편의성을 제공합니다.
 
 <br/>
 
