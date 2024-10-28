@@ -1,7 +1,74 @@
-# 미정
+# boostproject
 
-## 팀 빌딩
+## 📔 소개
 
-- [그라운드 룰](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [우리들의 목표](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%EB%AA%A9%ED%91%9C)
+- 팀원 소개
+- 프로젝트 소개
+
+## 🎯 프로젝트 규칙
+
+- [팀 그라운드 룰](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- 코드 컨벤션
 - [GitHub Rule](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%88-GitHub-Rule)
+- [우리들의 목표](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%EB%AA%A9%ED%91%9C)
+- 폴더 구조
+
+
+## 💻 프로젝트 기획
+
+- 기술 스택
+- 피그마
+- 회의록
+- API 명세
+
+## 📋 Backlog
+
+- 1주차
+- 2주차
+- 3주차
+- 4주차
+- 5주차
+- 6주차
+
+## 👋 데일리 스크럼
+
+- 1주차
+- 2주차
+- 3주차
+- 4주차
+- 5주차
+- 6주차
+
+## 📘 개인 회고
+
+- 1주차
+- 2주차
+- 3주차
+- 4주차
+- 5주차
+- 6주차
+
+## 📚 그룹 회고
+
+- 1주차
+- 2주차
+- 3주차
+- 4주차
+- 5주차
+- 6주차
+
+## ✒️ 멘토링 일지
+
+- 1주차
+- 2주차
+- 3주차
+- 4주차
+- 5주차
+- 6주차
+
+## 🍀 공유 문서
+
+- NestJS를 선택한 이유
+- Next.js 15를 선택한 이유
+
+## ⚠️ 트러블 슈팅
