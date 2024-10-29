@@ -94,10 +94,10 @@
   <summary>🍀공유 문서</summary>
 
   - [💻Next.js 15를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-  - NestJS를 선택한 이유
-  - [🖥️OpenVidu를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/WebRTC-%E2%80%90-OpenVidu%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-  - [📏TypeORM을 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-  - [채팅 기능 구현을 위해 WebSocket을 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%EC%9D%84-%EC%9C%84%ED%95%B4-WebSocket%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [💻 Next.js 15를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [🖥️ OpenVidu를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/WebRTC-%E2%80%90-OpenVidu%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [📏 TypeORM을 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [💬 채팅 기능 구현을 위해 WebSocket을 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%EC%9D%84-%EC%9C%84%ED%95%B4-WebSocket%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 </details>
 
 <details open>
