@@ -78,3 +78,16 @@
 위와 같은 특징을 고려하였을 때 타입 안정성 지원과 직관적으로 스키마를 정의할 수 있는 `Prisma` 도 고려하였지만, 저희 서비스 특성 상 실시간으로 동작하는 기능이 많기 때문에 성능이 중요하다고 판단하였습니다. 
 
 또한 6주라는 짧은 프로젝트 기간을 고려하였을 때 러닝커브를 무시할 수 없었기 때문에 최종적으로 `TypeORM`을 사용하기로 결정하였습니다.
+
+<br/>
+
+## 참고 자료
+
+* https://www.npmjs.com/package/typeorm-transactional
+* https://codebibimppap.tistory.com/16
+* https://monday9pm.com/typeorm-%EC%9D%B4%EB%8C%80%EB%A1%9C-%EA%B4%9C%EC%B0%AE%EC%9D%80%EA%B0%80-1-%ED%94%84%EB%A1%9C%EB%8D%95%EC%85%98%EC%97%90-%EC%A0%81%ED%95%A9%ED%95%98%EC%A7%80-%EC%95%8A%EC%9D%80-3%EA%B0%80%EC%A7%80-%EC%9D%B4%EC%9C%A0-2a92a101d934
+* https://stackshare.io/stackups/mikroorm-vs-typeorm
+* https://dev.to/afl_ext/prisma-vs-typeorm-description-and-comparison-4bob
+* https://e-room.tistory.com/225
+* https://choidr.tistory.com/entry/TypeORM-N-1-%EB%AC%B8%EC%A0%9C
+
