@@ -97,7 +97,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>⚠️트러블 슈팅</summary>
 
 </details>
