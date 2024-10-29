@@ -21,13 +21,22 @@
 <details>
   <summary>💻프로젝트 기획</summary>
 
-  - 기술 스택
   - [🎨피그마](https://www.figma.com/design/jykNeGhfgzFa0meKngwVGC/Web12-Team-Project?node-id=3203-2446&node-type=canvas&t=tTdcm6Duc3CytEt0-0)
   - 회의록
   - API 명세
   - [📒Notion](https://broken-bubble-48c.notion.site/Web12-Team-Project-db7e416f79ce4e3e9a7d6c0f60a87c3f)
   - [프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/48)
 
+</details>
+
+<details open>
+  <summary>🍀기술 스택</summary>
+
+  - [💻 Next.js 15를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [💻 NestJS를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [🖥️ OpenVidu를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/WebRTC-%E2%80%90-OpenVidu%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [📏 TypeORM을 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+  - [💬 채팅 기능 구현을 위해 WebSocket을 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%EC%9D%84-%EC%9C%84%ED%95%B4-WebSocket%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 </details>
 
 <details>
@@ -91,13 +100,8 @@
 </details>
 
 <details open>
-  <summary>🍀공유 문서</summary>
+  <summary>🌈문제 해결 과정</summary>
 
-  - [💻 Next.js 15를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-  - [💻 NestJS를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-  - [🖥️ OpenVidu를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/WebRTC-%E2%80%90-OpenVidu%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-  - [📏 TypeORM을 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-  - [💬 채팅 기능 구현을 위해 WebSocket을 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%EC%B1%84%ED%8C%85-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84%EC%9D%84-%EC%9C%84%ED%95%B4-WebSocket%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 </details>
 
 <details open>
