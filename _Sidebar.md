@@ -89,7 +89,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary>🍀공유 문서</summary>
 
   - [💻Next.js 15를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
@@ -97,7 +97,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary>⚠️트러블 슈팅</summary>
 
 </details>
