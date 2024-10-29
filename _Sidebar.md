@@ -26,7 +26,7 @@
   - 회의록
   - API 명세
   - [📒Notion](https://broken-bubble-48c.notion.site/Web12-Team-Project-db7e416f79ce4e3e9a7d6c0f60a87c3f)
-  - [프로젝트 백로그]()
+  - [프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/48)
 
 </details>
 
