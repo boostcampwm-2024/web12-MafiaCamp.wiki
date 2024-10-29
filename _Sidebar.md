@@ -2,25 +2,31 @@
 
 <details>
   <summary>📔소개</summary>
+
   - 팀원 소개
   - 프로젝트 소개
   - [🎯우리들의 목표](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%8E%AF%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%EB%AA%A9%ED%91%9C)
+
 </details>
 
 <details>
   <summary>🎯프로젝트 규칙</summary>
+
   - [📖팀 그라운드 룰](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%96%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
   - [☑️코드 컨벤션](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%E2%98%91%EF%B8%8F%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [📈GitHub Rule](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%88GitHub-Rule)
+
 </details>
 
 <details>
   <summary>💻프로젝트 기획</summary>
+
   - 기술 스택
   - [🎨피그마](https://www.figma.com/design/jykNeGhfgzFa0meKngwVGC/Web12-Team-Project?node-id=3203-2446&node-type=canvas&t=tTdcm6Duc3CytEt0-0)
   - 회의록
   - API 명세
   - [📒Notion](https://broken-bubble-48c.notion.site/Web12-Team-Project-db7e416f79ce4e3e9a7d6c0f60a87c3f)
+
 </details>
 
 
