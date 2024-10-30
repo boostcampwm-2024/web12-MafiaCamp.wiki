@@ -1,4 +1,4 @@
-# boostproject
+# MafiaCamp
 
 <details>
   <summary>📔소개</summary>
