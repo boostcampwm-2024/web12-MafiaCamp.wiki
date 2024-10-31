@@ -24,7 +24,7 @@
   - [🎨피그마](https://www.figma.com/design/jykNeGhfgzFa0meKngwVGC/Web12-Team-Project?node-id=3203-2446&node-type=canvas&t=tTdcm6Duc3CytEt0-0)
   - 회의록
   - API 명세
-  - [📒Notion](https://broken-bubble-48c.notion.site/web12-MafiaCamp-db7e416f79ce4e3e9a7d6c0f60a87c3f)
+  - [📒기획서](https://broken-bubble-48c.notion.site/116351182b074467b8c69d7535bba23d?pvs=4)
   - [📦프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/48)
 
 </details>
