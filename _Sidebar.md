@@ -23,7 +23,7 @@
 
   - [📒기획서](https://broken-bubble-48c.notion.site/116351182b074467b8c69d7535bba23d?pvs=4)
   - [🎨피그마](https://www.figma.com/design/jykNeGhfgzFa0meKngwVGC/Web12-Team-Project?node-id=3203-2446&node-type=canvas&t=tTdcm6Duc3CytEt0-0)
-  - 회의록
+  - [📝회의록](https://www.notion.so/12cc95a1e2c6810fb297f33bb782f817?v=12cc95a1e2c6814ebd96000cfbf3113a)
   - API 명세
   - [📦프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/48)
 
