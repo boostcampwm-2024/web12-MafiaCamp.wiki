@@ -3,7 +3,7 @@
 <details>
   <summary>📔소개</summary>
 
-  - 팀원 소개
+  - [👥팀원 소개](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%91%A5%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
   - 프로젝트 소개
   - [🎯우리들의 목표](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%8E%AF%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%EB%AA%A9%ED%91%9C)
 
