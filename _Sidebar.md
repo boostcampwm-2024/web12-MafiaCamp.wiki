@@ -78,7 +78,7 @@
 <details>
   <summary>📚그룹 회고</summary>
 
-  - 📕1주차
+  - 📕[1주차 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
   - 📘2주차
   - 3주차
   - 4주차
