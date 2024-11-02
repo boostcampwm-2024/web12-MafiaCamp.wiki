@@ -66,7 +66,7 @@
 <details>
   <summary>📘개인 회고</summary>
 
-  - 📕1주차
+  - [📕1주차](https://www.notion.so/boostcamp-wm/week1-a0722fe46abb4a6d80edd0087de36c4a)
   - 📘2주차
   - 3주차
   - 4주차
