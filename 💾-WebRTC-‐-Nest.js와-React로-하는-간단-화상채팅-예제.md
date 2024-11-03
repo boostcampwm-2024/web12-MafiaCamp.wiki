@@ -3,7 +3,7 @@
 
 
 ## 학습하기 앞서...
-- 예제를 하기에 앞서 먼저 [WebRTC 개념정리](https://broken-bubble-48c.notion.site/OpenVidu-1dc2e9f0092f4846854f353174f30cb5)부터 학습하는걸 강추드립니다.
+- 예제를 하기에 앞서 먼저 [WebRTC 개념정리](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%93%93WebRTC-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC)부터 학습하는걸 강추드립니다.
 - 로컬환경에서 다루기에 가장 어려운 점은 SSL 인증서인 것 같네요...
 - WebRTC 통신을 통한 화상채팅을 진행하기 위해서는 HTTPS가 필수
 - React, Nest, OpenVidu 3개 전부 SSL 인증서가 있어야 함
