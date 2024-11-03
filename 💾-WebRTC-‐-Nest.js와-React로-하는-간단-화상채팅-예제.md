@@ -582,7 +582,7 @@ docker system prune -a
 
 ## 8. OpenVidu 대시보드 접속
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ccf0736b-d9d2-4617-b42a-beab61113597/a875ed4d-40d3-4946-82cd-7ce125916923/image.png)
+![image](https://github.com/user-attachments/assets/98db88db-1d74-45cf-ae26-78807fa6edd5)
 
 ## 9. nest 연동
 
@@ -605,7 +605,7 @@ NODE_TLS_REJECT_UNAUTHORIZED=0
 
 1. OpenVidu 모듈 생성
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ccf0736b-d9d2-4617-b42a-beab61113597/3c7ab906-b29b-4a4f-a766-f60eab6a71a5/image.png)
+![image](https://github.com/user-attachments/assets/9bdd64ee-8641-4c5b-ae26-3c216478abe5)
 
 1. OpenViduService 구현
 
