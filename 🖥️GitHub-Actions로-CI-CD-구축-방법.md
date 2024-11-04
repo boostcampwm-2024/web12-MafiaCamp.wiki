@@ -19,7 +19,6 @@
   - [Job 설정하기](#job-설정하기)
 - [Step 3 - CI/CD 테스트하기](#step-3---cicd-테스트하기)
 - [참고 자료](#참고-자료)
-- [Comments](#comments)
 
 ## 개요
 
