@@ -1,6 +1,6 @@
 # MafiaCamp
 
-<details>
+<details open>
   <summary>📔소개</summary>
 
   - [👥팀원 소개](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%91%A5%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
@@ -9,7 +9,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>🎯프로젝트 규칙</summary>
 
   - [📖팀 그라운드 룰](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%96%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
@@ -18,18 +18,18 @@
 
 </details>
 
-<details>
+<details open>
   <summary>💻프로젝트 기획</summary>
 
   - [📒기획서](https://broken-bubble-48c.notion.site/116351182b074467b8c69d7535bba23d?pvs=4)
   - [🎨피그마](https://www.figma.com/design/jykNeGhfgzFa0meKngwVGC/Web12-Team-Project?node-id=3203-2446&node-type=canvas&t=tTdcm6Duc3CytEt0-0)
   - [📝회의록](https://www.notion.so/12cc95a1e2c6810fb297f33bb782f817?v=12cc95a1e2c6814ebd96000cfbf3113a)
-  - API 명세
+  - [📄API 명세](https://www.notion.so/API-12cc95a1e2c681e6804bd8d3a4de6ba6)
   - [📦프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/48)
 
 </details>
 
-<details>
+<details open>
   <summary>🍀기술 스택</summary>
 
   - [💻 Next.js 15를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
@@ -43,51 +43,14 @@
   - [📦 Docker의 개념과 사용 방법](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%93%A6Docker%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 </details>
 
-
-<details>
-  <summary>📋Backlog</summary>
-
-  - 📕1주차
-  - 📘2주차
-  - 3주차
-  - 4주차
-  - 5주차
-  - 6주차
-
-</details>
-
-<details>
-  <summary>👋데일리 스크럼</summary>
-
-  - 📕1주차
-  - 📘2주차
-  - 3주차
-  - 4주차
-  - 5주차
-  - 6주차
-
-</details>
-
-<details>
-  <summary>📘개인 회고</summary>
-
-  - 📕1주차
-  - 📘2주차
-  - 3주차
-  - 4주차
-  - 5주차
-  - 6주차
-
-</details>
-
-<details>
+<details open>
   <summary>📚그룹 회고</summary>
 
   - [🖊️ 그룹 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%96%8A%EF%B8%8F%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
-<details>
+<details open>
   <summary>✒️멘토링 일지</summary>
 
   - [📕1주차](https://www.notion.so/boostcamp-wm/week1-a0722fe46abb4a6d80edd0087de36c4a)
