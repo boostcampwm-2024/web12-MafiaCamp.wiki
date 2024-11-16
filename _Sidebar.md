@@ -54,11 +54,8 @@
   <summary>✒️멘토링 일지</summary>
 
   - [📕1주차](https://www.notion.so/boostcamp-wm/week1-a0722fe46abb4a6d80edd0087de36c4a)
-  - 📘2주차
   - [📗3주차](https://www.notion.so/boostcamp-wm/Web12-week3-2001f1924e324df9a7ac5f3c2116d4df)
-  - 4주차
-  - 5주차
-  - 6주차
+  - [📘5주차]
 
 </details>
 
