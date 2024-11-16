@@ -107,4 +107,6 @@
 <details open>
   <summary>⚠️트러블 슈팅</summary>
 
+  - [🔧Enter키 이벤트 중복 호출 문제](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%94%A7Enter%ED%82%A4-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A4%91%EB%B3%B5-%ED%98%B8%EC%B6%9C-%EB%AC%B8%EC%A0%9C)
+
 </details>
