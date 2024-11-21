@@ -26,6 +26,7 @@
   - [📝회의록](https://www.notion.so/12cc95a1e2c6810fb297f33bb782f817?v=12cc95a1e2c6814ebd96000cfbf3113a)
   - [📄API 명세](https://www.notion.so/API-12cc95a1e2c681e6804bd8d3a4de6ba6)
   - [📦프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/48)
+  - [마피아 게임 규칙](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%EB%A7%88%ED%94%BC%EC%95%84-%EA%B2%8C%EC%9E%84-%EA%B7%9C%EC%B9%99)
 
 </details>
 
