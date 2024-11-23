@@ -42,6 +42,7 @@
   - [💾 WebRTC ‐ Nest.js와 React로 하는 간단 화상채팅 예제](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%92%BE-WebRTC-%E2%80%90-Nest.js%EC%99%80-React%EB%A1%9C-%ED%95%98%EB%8A%94-%EA%B0%84%EB%8B%A8-%ED%99%94%EC%83%81%EC%B1%84%ED%8C%85-%EC%98%88%EC%A0%9C)
   - [🖥️ GitHub Actions로 CI/CD 구축 방법](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%96%A5%EF%B8%8FGitHub-Actions%EB%A1%9C-CI-CD-%EA%B5%AC%EC%B6%95-%EB%B0%A9%EB%B2%95)
   - [📦 Docker의 개념과 사용 방법](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%93%A6Docker%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+  - [🔎 OAuth 기본 인증 과정과 예제](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/OAuth-%EC%A0%95%EC%9D%98%EC%99%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%A9%EB%B2%95)
 </details>
 
 <details open>
