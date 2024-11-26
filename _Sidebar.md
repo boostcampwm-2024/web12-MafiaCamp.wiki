@@ -63,7 +63,9 @@
 </details>
 
 <details open>
-  <summary>🌈문제 해결 과정</summary>
+  <summary>🌈개발 일지</summary>
+
+  - [🗒️개발 일지](https://www.notion.so/9444cb31388548fc9499e37cc7f46e82)
 
 </details>
 
