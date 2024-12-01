@@ -80,13 +80,18 @@
 </details>
 
 <details open>
-  <summary>⚠️트러블 슈팅</summary>
+  <summary>🔧트러블 슈팅</summary>
 
-  - [🔧트러블 슈팅](https://www.notion.so/142c95a1e2c6808baba9f45760c6b5ae)
   - [NestJS, mkcert CA 인증서 문제해결 방법](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/NestJS,-mkcert-CA-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95)
   - [openvidu ICE 후보 관련 오류](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/openvidu-ICE-%ED%9B%84%EB%B3%B4-%EA%B4%80%EB%A0%A8-%EC%98%A4%EB%A5%98)
   - [Enter키 이벤트 중복 호출 문제](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/Enter%ED%82%A4-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A4%91%EB%B3%B5-%ED%98%B8%EC%B6%9C-%EB%AC%B8%EC%A0%9C)
   - [mutex lock 문제](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/mutex-lock-%EB%AC%B8%EC%A0%9C)
   - [투표 대상자 지정 오류](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%ED%88%AC%ED%91%9C-%EB%8C%80%EC%83%81%EC%9E%90-%EC%A7%80%EC%A0%95-%EC%98%A4%EB%A5%98)
+  - [openvidu 세션 종료 메서드 오류](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/openvidu-%EC%84%B8%EC%85%98-%EC%A2%85%EB%A3%8C-%EB%A9%94%EC%84%9C%EB%93%9C-%EC%98%A4%EB%A5%98)
+  - [캐시로 인한 미들웨어 미호출 및 페이지 전환 오류](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%EC%BA%90%EC%8B%9C%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4-%EB%AF%B8%ED%98%B8%EC%B6%9C-%EB%B0%8F-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%84%ED%99%98-%EC%98%A4%EB%A5%98)
+  - [다크 모드에서 텍스트가 보이지 않는 문제](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C%EC%97%90%EC%84%9C-%ED%85%8D%EC%8A%A4%ED%8A%B8%EA%B0%80-%EB%B3%B4%EC%9D%B4%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+  - [게임 방에서 새로고침 또는 브라우저 탭을 닫을 때의 예외 처리](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%EA%B2%8C%EC%9E%84-%EB%B0%A9%EC%97%90%EC%84%9C-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EB%98%90%EB%8A%94-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%ED%83%AD%EC%9D%84-%EB%8B%AB%EC%9D%84-%EB%95%8C%EC%9D%98-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC)
+
+
 
 </details>
