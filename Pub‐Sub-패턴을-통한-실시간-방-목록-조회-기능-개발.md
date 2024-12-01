@@ -46,6 +46,6 @@ export class EventManager {
 
 ## 결과
 
-현재는 아래와 같이 로비에서 변경되는 방 목록을 실시간으로 조회할 수 있습니다.
+사용자들은 아래와 같이 로비에서 변경되는 방 목록을 실시간으로 조회할 수 있습니다.
 
 ![ezgif-5-918264ac6f](https://github.com/user-attachments/assets/840f034b-84a9-46ce-82af-848edb7b194f)
