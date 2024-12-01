@@ -5,11 +5,12 @@
 **오류**
 
 <img width="537" alt="image" src="https://github.com/user-attachments/assets/a0995686-03e6-4079-bd97-6b3ed54db0f7">
+
 - `[ICE_CONNECTION_DISCONNECTED] Handling ICE_CONNECTION_DISCONNECTED event. Waiting for ICE to be restored and reconnect stream str_CAM_YJkr_con_HBtgeAZML5 (Publisher) if not possible`
 - `[ICE_CONNECTION_DISCONNECTED] ICE connection of stream str_CAM_YJkr_con_HBtgeAZML5 (Publisher) couldn't be restored after ICE_CONNECTION_DISCONNECTED event. Current ICE connection state after 4000 ms: disconnected`
 - `[ICE_CONNECTION_DISCONNECTED] Stream str_CAM_YJkr_con_HBtgeAZML5 (Publisher) failed to reconnect after ICE_CONNECTION_DISCONNECTED. Current ICE connection state: checking`
     
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ccf0736b-d9d2-4617-b42a-beab61113597/1c8d192a-0364-4c0e-b0ba-fa09faa079f9/image.png)
+    <img width="288" alt="image" src="https://github.com/user-attachments/assets/2c59ed87-144c-4b87-929d-390430012312">
     
 <br/>
 
