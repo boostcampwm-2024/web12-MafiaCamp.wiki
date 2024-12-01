@@ -68,9 +68,9 @@
 </details>
 
 <details open>
-  <summary문제 해결 경험</summary>
+  <summary>문제 해결 경험</summary>
 
-  - [ㅇ](https://www.notion.so/142c95a1e2c6808baba9f45760c6b5ae)
+  - [유한 상태 기계](https://www.notion.so/142c95a1e2c6808baba9f45760c6b5ae)
   - [🔐 동시성 이슈를 해결하기 위한 LockManager 만들기](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%94%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%9D%B4%EC%8A%88%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-LockManager-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 </details>
