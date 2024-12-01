@@ -20,7 +20,7 @@
 <br/>
 
 # 아키텍처 🏗️
-![image](https://github.com/user-attachments/assets/11e82a50-344d-4633-9fe0-d6db1448add7)
+<img width="670" alt="image" src="https://github.com/user-attachments/assets/080745a9-d32f-4858-b0d9-b6acd28bb681">
 
 <br/>
 
