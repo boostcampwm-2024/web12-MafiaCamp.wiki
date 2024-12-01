@@ -83,8 +83,6 @@
     - 오늘 작업 내용, 어려움 등을 공유 환영!
 - Sprint 계획은 1주 단위로 실행
 - PR 올린거 3명이 전부 코드 리뷰 후 `Merge` 하기
-    - 코드 리뷰 컨벤션: 뱅크샐러드
-    - [코드 리뷰 in 뱅크샐러드 개발 문화 | 뱅크샐러드](https://blog.banksalad.com/tech/banksalad-code-review-culture/)
 - 맨 처음 올라온 PR부터 코드 리뷰 후 `Merge` 하기
 - 미리 정해둔 Convention 따르기
 - 주 1회 그룹 리뷰 시간과 같이, 학습한 내용 또는 구현 과정에서의 어려움과 해결 과정 등을 공유하는 시간 가지기
