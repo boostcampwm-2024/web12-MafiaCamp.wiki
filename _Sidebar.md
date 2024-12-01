@@ -43,8 +43,6 @@
   - [🖥️ GitHub Actions로 CI/CD 구축 방법](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%96%A5%EF%B8%8FGitHub-Actions%EB%A1%9C-CI-CD-%EA%B5%AC%EC%B6%95-%EB%B0%A9%EB%B2%95)
   - [📦 Docker의 개념과 사용 방법](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%93%A6Docker%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
   - [🔎 OAuth 기본 인증 과정과 예제](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/OAuth-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC%EC%99%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%A9%EB%B2%95)
-  - [🔐 동시성 이슈를 해결하기 위한 LockManager 만들기](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%94%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%9D%B4%EC%8A%88%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-LockManager-%EB%A7%8C%EB%93%A4%EA%B8%B0)
-</details>
 
 <details open>
   <summary>📚그룹 회고</summary>
@@ -66,6 +64,14 @@
   <summary>🌈개발 일지</summary>
 
   - [🗒️개발 일지](https://www.notion.so/9444cb31388548fc9499e37cc7f46e82)
+
+</details>
+
+<details open>
+  <summary문제 해결 경험</summary>
+
+  - [ㅇ](https://www.notion.so/142c95a1e2c6808baba9f45760c6b5ae)
+  - [🔐 동시성 이슈를 해결하기 위한 LockManager 만들기](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%94%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%9D%B4%EC%8A%88%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-LockManager-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 </details>
 
