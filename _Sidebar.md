@@ -75,6 +75,7 @@
   - [유한 상태 기계를 이용한 게임 진행 모델링](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%EC%9C%A0%ED%95%9C-%EC%83%81%ED%83%9C-%EA%B8%B0%EA%B3%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EA%B2%8C%EC%9E%84-%EC%A7%84%ED%96%89-%EB%AA%A8%EB%8D%B8%EB%A7%81)
   - [🔐 동시성 이슈를 해결하기 위한 LockManager 만들기](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%94%90-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%9D%B4%EC%8A%88%EB%A5%BC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-LockManager-%EB%A7%8C%EB%93%A4%EA%B8%B0)
   - [⏰ RxJS로 실시간 타이머 구축하기](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%E2%8F%B0-Rxjs%EB%A1%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B0%A9-%ED%83%80%EC%9D%B4%EB%A8%B8-%EA%B4%80%EB%A6%AC)
+  - [🐳Next.js와 Docker를 사용한 빌드 최적화하기](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%90%B3Next.js%EC%99%80-Docker%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EB%B9%8C%EB%93%9C-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0)
 
 </details>
 
