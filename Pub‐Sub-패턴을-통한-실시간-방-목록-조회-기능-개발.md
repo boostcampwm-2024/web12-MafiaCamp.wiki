@@ -32,7 +32,7 @@ export class EventManager {
     if (!subscribers[eventName]) {
       subscribers[eventName] = [];
     }
-    const index = subscribers[eventName].push(handler) - 1;
+    subscribers[eventName].push(handler);
 
     return {
       unsubscribe() {
