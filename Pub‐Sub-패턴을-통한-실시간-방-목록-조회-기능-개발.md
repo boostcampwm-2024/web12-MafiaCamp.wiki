@@ -24,7 +24,7 @@ export class EventManager {
     if (!subscribers[eventName]) {
       return;
     }
-    subscribers[eventName].forEach((handler) => handler(e));
+    subscribers[eventName].forEach((subscriber) => subscriber(e));
   }
 
   subscribe(eventName: string, handler: Subscriber): Subscription {
@@ -36,7 +36,9 @@ export class EventManager {
 
     return {
       unsubscribe() {
-        subscribers[eventName].splice(index, 1);
+        subscribers[eventName] = subscribers[eventName].filter(
+          (subscriber) => subscriber !== handler,
+        );
       },
     };
   }
