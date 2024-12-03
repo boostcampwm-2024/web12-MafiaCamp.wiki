@@ -184,6 +184,6 @@ EXPOSE 3000
 **CMD [ "node", "server.js" ]**
 ```
 
-그 결과 Docker 이미지 크기를 `211 MB` 로 상당히 줄일 수 있었습니다.
+그 결과 Docker 이미지 크기를 `202 MB` 로 상당히 줄일 수 있었습니다.
 
-![화면 캡처 2024-11-27 183930](https://github.com/user-attachments/assets/ff4c4183-b4fd-4e3d-b2af-af87cd45b5f5)
+![image](https://github.com/user-attachments/assets/2e0871f8-c86c-4216-a823-c51d85b11f99)
