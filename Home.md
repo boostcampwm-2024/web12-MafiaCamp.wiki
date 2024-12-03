@@ -171,29 +171,3 @@
 | Database             | ![](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![](https://img.shields.io/badge/redis-%23DD0031.svg?logo=redis&logoColor=white)                                                                                                                                                                                                                                                                                                                                                                                               |
 | Infrastructure       | ![](https://img.shields.io/badge/Nginx-009639?logo=Nginx&logoColor=white) ![](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![](https://img.shields.io/badge/Github%20Actions-%232671E5.svg?logo=githubactions&logoColor=white) ![](https://img.shields.io/badge/Naver%20Cloud%20Platform-03C75A?logo=naver&logoColor=ffffff)                                                                                                                                                                                                  |
 | Collabortation Tools | ![](https://img.shields.io/badge/Figma-%23F24E1E.svg?logo=figma&logoColor=white) ![](https://img.shields.io/badge/-Notion-000000?logo=notion&logoColor=white) ![](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white) ![](https://img.shields.io/badge/-Slack-4A154B?logo=slack&logoColor=white)                                                                                                                                                                                                                                    |
-
-<br/>
-
-## 📞 커뮤니케이션은 이렇게!
-
-- 슬랙 읽었으면 반응하기
-- 슬랙 팀 채팅방 알림 필수 켜기
-- 언급 당하면 꼭 답해주기
-- 언급하기 전에 시간 한번 보기
-- 코어타임 내 점심시간(12시 ~ 13시) 제외 1시간 이내 응답
-
-<br/>
-
-## 💻 개발은 이렇게!
-
-- 하루 개발 시작 전 오늘 할 태스크 공유하기
-- 개발 마무리 단계 오늘 완료한 태스크 공유하기
-- Daily 개발 일지를 작성하여 개발상황 기록하기
-  - 오늘 작업 내용, 어려움 등을 공유 환영!
-- Sprint 계획은 1주 단위로 실행
-- PR 올린거 3명이 전부 코드 리뷰 후 `Merge` 하기
-- 맨 처음 올라온 PR부터 코드 리뷰 후 `Merge` 하기
-- 미리 정해둔 Convention 따르기
-- 주 1회 그룹 리뷰 시간과 같이, 학습한 내용 또는 구현 과정에서의 어려움과 해결 과정 등을 공유하는 시간 가지기
-- 최대한 코어 타임을 준수하기
-  - 그 외 시간에도 작업이 필요하면 하지만 그것을 당연하게 강요하는 분위기 만들지 않기
