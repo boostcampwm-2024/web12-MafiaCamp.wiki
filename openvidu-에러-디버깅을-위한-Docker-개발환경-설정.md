@@ -165,18 +165,20 @@ docker ps
 docker stop <CONTAINER_NAME_OR_ID>
 ```
 
-1. **pid 번호를 통한 프로세스 종료시키기**
+2. **pid 번호를 통한 프로세스 종료시키기**
 
 ```bash
 sudo lsof -i :3001
 sudo kill -9 <PID>
 ```
 
-1. **네트워크 제거하는 명령어 입력** (저는 해당 방식으로 해결했습니다.)
+3. **네트워크 제거하는 명령어 입력** (저는 해당 방식으로 해결했습니다.)
 
 ```bash
 docker network prune
 ```
+
+<br/>
 
 ### 3. EINVALIDTAGNAME
 
@@ -204,6 +206,8 @@ command: npm install --include=dev && npm run start:dev
 command: ["sh", "-c", "npm install --include=dev && npm run start:dev"]
 ```
 
+<br/>
+
 ### 4. 'ContainerConfig’ 에러
 
 ```bash
@@ -230,6 +234,8 @@ Traceback (most recent call last):
 sudo curl -L "https://github.com/docker/compose/releases/download/v2.27.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 sudo chmod +x /usr/local/bin/docker-compose
 ```
+
+<br/>
 
 ## 결과
 
