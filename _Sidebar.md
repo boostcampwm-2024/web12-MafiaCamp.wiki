@@ -48,6 +48,7 @@
   <summary>📚그룹 회고</summary>
 
   - [🖊️그룹 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%96%8A%EF%B8%8F%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+  - [1주차 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
