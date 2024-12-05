@@ -1,6 +1,6 @@
 # MafiaCamp
 
-<details open>
+<details>
   <summary>📔소개</summary>
 
   - [👥팀원 소개](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%91%A5%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
@@ -9,7 +9,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary>🎯프로젝트 규칙</summary>
 
   - [📖팀 그라운드 룰](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%96%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
@@ -18,7 +18,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary>💻프로젝트 기획</summary>
 
   - [📒기획서](https://broken-bubble-48c.notion.site/116351182b074467b8c69d7535bba23d?pvs=4)
