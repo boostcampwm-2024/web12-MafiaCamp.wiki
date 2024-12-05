@@ -52,15 +52,6 @@
 </details>
 
 <details open>
-  <summary>✒️멘토링 일지</summary>
-
-  - [📕1주차](https://www.notion.so/boostcamp-wm/week1-a0722fe46abb4a6d80edd0087de36c4a)
-  - [📗3주차](https://www.notion.so/boostcamp-wm/Web12-week3-2001f1924e324df9a7ac5f3c2116d4df)
-  - [📘5주차](https://www.notion.so/boostcamp-wm/Web12-week5-9c52ca4e97ea4d39b783960427b6d14a)
-
-</details>
-
-<details open>
   <summary>🌈개발 일지</summary>
 
   - [🗒️개발 일지](https://www.notion.so/9444cb31388548fc9499e37cc7f46e82)
