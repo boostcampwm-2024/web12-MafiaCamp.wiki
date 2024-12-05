@@ -51,7 +51,7 @@
   - [1주차 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
   - [2주차 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
   - [3주차 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-  - [5주차 회고]()
+  - [5주차 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
