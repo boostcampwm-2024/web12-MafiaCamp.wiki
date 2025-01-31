@@ -1,6 +1,6 @@
 # MafiaCamp
 
-<details>
+<details open>
   <summary>📔소개</summary>
 
   - [👥팀원 소개](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%91%A5%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
@@ -9,7 +9,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>🎯프로젝트 규칙</summary>
 
   - [📖팀 그라운드 룰](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%93%96%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
@@ -18,7 +18,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>💻프로젝트 기획</summary>
 
   - [📒기획서](https://broken-bubble-48c.notion.site/116351182b074467b8c69d7535bba23d?pvs=4)
@@ -30,7 +30,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>🍀기술 스택</summary>
 
   - [💻 Next.js 15를 선택한 이유](https://github.com/boostcampwm-2024/web12-boostproject/wiki/%F0%9F%92%BBNext.js-15%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
@@ -45,7 +45,7 @@
   - [🔎 OAuth 기본 인증 과정과 예제](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/OAuth-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC%EC%99%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%A9%EB%B2%95)
 </details>
 
-<details>
+<details open>
   <summary>📚그룹 회고</summary>
 
   - [🖊️그룹 회고](https://github.com/boostcampwm-2024/web12-MafiaCamp/wiki/%F0%9F%96%8A%EF%B8%8F%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
@@ -56,7 +56,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>🌈개발 일지</summary>
 
   - [🗒️개발 일지](https://www.notion.so/9444cb31388548fc9499e37cc7f46e82)
