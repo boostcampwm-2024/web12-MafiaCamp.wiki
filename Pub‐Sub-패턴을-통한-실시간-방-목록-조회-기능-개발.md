@@ -14,7 +14,18 @@
 
 챌린지 과정에서 배웠던 Pub/Sub 패턴을 사용해 구현했습니다. 아래와 같은 EventManager 클래스를 통해 이벤트를 구독할 수 있고, 이벤트가 발행되는 순간에 등록되어 있던 구독자들에게 전파됩니다.
 
-```jsx
+```js
+export type SocketEvent = {
+  event: string;
+  data: any;
+};
+
+export type Subscriber = (e: SocketEvent) => void;
+
+export type Subscription = {
+  unsubscribe: () => void;
+};
+
 @Injectable()
 export class EventManager {
   private readonly subscribers: Record<string, Subscriber[]> = {};
